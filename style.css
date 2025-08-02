@@ -1,0 +1,326 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    text-decoration: none;
+    list-style: none;
+    padding-right: 250px;
+}
+.konteyner{
+    width: 100%;
+height: 630px;
+gap: 80px;
+
+
+top: 104px;
+left: 197px;
+padding-top: 80px;
+padding-bottom: 80px;
+background-image: url(./cover.png);
+
+
+}
+b{
+    font-size: 50px;
+    margin: 50px;
+}
+p{
+    margin: 50px;
+   
+}
+h1{
+    margin-left: 50px;
+}
+.bir{
+    margin-left: 50px;
+    padding: 5px;
+    width: 149px;
+height: 48px;
+gap: 10px;
+color: rgb(62, 62, 237);
+background-color: white;
+border-radius: 15px;
+border: none;
+
+}
+.ikki{
+    margin-left: 5px;
+    padding: 5px;
+    width: 149px;
+height: 48px;
+gap: 10px;
+color: rgb(54, 54, 245);
+background-color: aliceblue;
+border-radius: 15px;
+border: none;
+}
+.ota{
+    width: 1240px;
+height: 210px;
+gap: 30px;
+
+display: flex;
+justify-content: space-between;
+
+}
+.q{
+    width: 330px;
+    height: 210px;
+    
+    position: relative;
+    bottom: 120px;
+    background-image: url(./col-md-4.png);
+}
+.w{
+     width: 330px;
+    height: 210px;
+   
+       position: relative;
+    bottom: 120px;
+    background-image: url(./card-item.png);
+}
+.e{
+     width: 330px;
+    height: 210px;
+  
+       position: relative;
+    bottom: 120px;
+    background-image: url(./card-item\ \(1\).png)
+}
+
+.ikkinci card{
+    background-color: aliceblue;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+}
+.ucinci{
+    width: 1440px;
+height: 699px;
+
+
+}
+.ucinci strong{
+    margin: 100px;
+}
+strong{
+    font-size: 50px;
+    padding: 50px;
+    padding: 50px;
+}
+.saxifa{
+    display: flex;
+    justify-content: space-between;
+}
+.tortinci matn{
+    
+    text-align: center;
+}
+.tortinci{
+    width: 100%;
+height: 854px;
+gap: 100px;
+
+left: 195px;
+padding-top: 100px;
+padding-bottom: 100px;
+
+display: flex;
+justify-content: space-between;
+}
+.matn{
+    display: flex;
+    justify-content: center;
+}
+.yt{
+    padding: 100px;
+}
+.soz strong{
+    font-size: 20px;
+}
+.soz b{
+    font-size: 40px;
+}
+.bewinci{
+    width: 100%;
+height: 400px;
+
+left: 195px;
+align-items: center;
+justify-content: center;
+display: flex;
+flex-direction: column;
+
+
+}
+.row{
+    width: 1050px;
+height: 175px;
+
+left: 195px;
+display: flex;
+justify-content: space-between;
+padding: 60px;
+
+}
+.lay{
+    width: 1050px;
+height: 164px;
+
+
+top: 175px;
+left: 195px;
+padding-top: 20px;
+padding-bottom: 20px;
+display: flex;
+justify-content: space-between;
+ background-color: rgb(87, 6, 163);
+}
+.lay b{
+    font-size: 25px;
+    color: white;
+   
+}
+ .lay input{
+    width: 400px;
+    height: 50px;
+    padding: 20px;
+    margin: 50px;
+}
+.lay button{
+    background-color: orange;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.oltinci{
+    width: 100% ;
+    height: 800px ;
+    display: flex;
+    justify-content: center; 
+  
+}
+.conteyner{
+    width: 1050px;
+height: 680px;
+gap: 80px;
+
+left: 195px;
+padding-top: 80px;
+padding-bottom: 80px;
+text-align: center;
+
+}
+.cardla{
+display: flex;
+justify-content: space-between;
+
+}
+container{
+    margin: 0px;
+    padding: 0px;
+    max-width: 1200px;
+}
+.yettinci{
+width: 100%;
+height: 750px;
+display: flex;
+justify-content: center;
+
+
+
+}
+.farm{
+    display: flex;
+    flex-direction: column;
+    
+    height: 750px;
+    width: 1050px;
+    gap: 15px;
+    
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+}
+.farm input{
+    gap: 15px;
+    width: 1000px;
+    height: 30px;
+    margin: 10px 0px;
+    padding: 5px;
+    color: grey;
+}
+select
+{
+height: 50px;
+width: 1000px;
+
+}
+.farm button{
+    background-color: orange;
+    color: white;
+    margin-top: 30px;
+    height: 30px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+}
+option{
+    padding: 5px;
+}
+select{
+    padding: 5px;
+    margin-top: 15px;
+}
+textarea{
+    padding: 6px;
+}
+footer{
+    width: 100%;
+    height: 407px;
+    
+    display: flex;
+    justify-content: space-between;
+    background-color: #16697A;
+    color: white;
+}
+footer card{
+    border: 2px solid rgb(11, 11, 11);
+    padding-top: 10px;
+    padding-left: 10px;
+   text-align: center;
+   display: flexbox;
+   
+}
+h3{
+    margin: 40px;
+}
+.finiw{
+    width: 100%;
+    height: 100px;
+    border: 2px solid green;
+    display: flex;
+    justify-content: space-between;
+}
+button:hover{
+    background-color: orange;
+    transition: 0.5s;
+}
+.q:hover{
+    box-shadow: 3px 3px 10px black;
+}
